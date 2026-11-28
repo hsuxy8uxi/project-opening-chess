@@ -512,9 +512,9 @@
 |---|---:|---|
 | 1.e4 | +0.05 | Claims e4 and frees the king's bishop. |
 | 1...d5 | +0.21 | Challenges e4 immediately. |
-| 2.exd5 | +0.14 | Takes Black's d-pawn and opens the e-file. |
-| 2...Nf6 | +0.76 | Develops the knight and attacks d5 instead of recapturing immediately. |
-| 3.d4 | +0.13 | Supports d5 with a second central pawn and claims space. |
+| 2.exd5 | +0.14 | Takes Black's d-pawn and makes the e-file half-open for White. |
+| 2...Nf6 | +0.76 | Develops the knight and attacks d5 instead of moving the queen to recapture immediately. |
+| 3.d4 | +0.13 | Occupies d4 with a second central pawn and claims space; the d5 pawn is not defended by it. |
 | 3...Bg4 | +1.22 | Develops the c8 bishop and pressures the d1 queen along g4–f3–e2–d1. |
 | 4.f3 | +1.06 | Attacks the g4 bishop with the f-pawn and weakens White's kingside. |
 | 4...Bf5 | +0.90 | Retreats the bishop to an active diagonal, where it attacks c2. |
@@ -650,7 +650,7 @@
 **Final preliminary evaluation:** +0.01  
 **Engine:** Sunfish 2023 JS port, depth 5.
 
-**Why play it?** White may use the queen to defend against the bishop's pressure and maintain the advanced d5 pawn. The queen can become a target for developing moves.
+**Why play it?** White may move the queen away from the bishop's pressure while defending the d4 pawn. The queen can become a target for developing moves.
 
 | Move | Position evaluation (White) | What the move does |
 |---|---:|---|
@@ -658,7 +658,7 @@
 | 1...d5 | +0.21 | Challenges the center. |
 | 2.exd5 | +0.14 | Captures Black's d-pawn. |
 | 2...Nf6 | +0.76 | Develops the knight and attacks d5. |
-| 3.d4 | +0.13 | Supports the advanced pawn and occupies d4. |
+| 3.d4 | +0.13 | Occupies d4 and claims additional central space; the pawn on d5 remains undefended by d4. |
 | 3...Bg4 | +1.22 | Develops the bishop and attacks the d1 queen along the open diagonal. |
 | 4.Qd3 | +0.01 | Moves the queen off the attacked d1 square, directly defends d4, and leaves the queen available for later central or kingside play. |
 
