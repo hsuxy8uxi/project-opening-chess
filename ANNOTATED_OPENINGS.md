@@ -103,7 +103,7 @@
 | 1...d6 | +0.39 | Controls e5 and opens the c8 bishop's diagonal; keeps several central structures available. |
 | 2.h3 | +0.08 | Controls g4, preventing an unsupported piece from comfortably occupying that square, at the cost of a tempo. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** No direct game record confirmed in this audit. The Postny–Klenburg search result on 365Chess displayed a conflicting opening header, so it is not counted.
 
 <a id="opening-004"></a>
 ## 004. Scandinavian Defense: Lugovskoy Gambit
@@ -609,7 +609,7 @@
 | 1...e5 | +0.01 | Claims e5 and opens the f8 bishop. |
 | 2.b4 | -1.16 | Offers the b-pawn to the f8 bishop while gaining queenside space; White hopes for activity. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** Three distinct game IDs in the 20,058-row Lichess CSV dataset (datasnaek/chess, mirrored at [GitHub source](https://github.com/Tanvib24/chess-outcome-prediction/blob/main/data/games.csv), blob `21bbb99067886a2a6eec881b99f30621cc2706a4`): [mwcADhNn](https://lichess.org/mwcADhNn), [EcGpAnob](https://lichess.org/EcGpAnob), [GtaYRXbm](https://lichess.org/GtaYRXbm). All three move lists start c4 e5 b4; two are rated. Live game pages were not retrievable. **Naming conflict:** a [ChessBio indexed entry](https://chessbio.com/term/english%20opening%3A%20wing%20gambit) describes this exact sequence as English Opening: Wing Gambit, but its full page returned an error. Crosswing is retained as a proposal under naming review, not a verified unnamed line.
 
 <a id="opening-032"></a>
 ## 032. Polish Opening: Eastern Fianchetto Defense
@@ -662,7 +662,7 @@
 | 3...Bg4 | +1.22 | Develops the bishop and attacks the d1 queen along the open diagonal. |
 | 4.Qd3 | +0.01 | Moves the queen off the attacked d1 square, directly defends d4, and leaves the queen available for later central or kingside play. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** 70 games in the September 2026 Lichess sample; 4.Qd3 after 1.e4 d5 2.exd5 Nf6 3.d4 Bg4. [Source](https://chessmoments.com/openings/scandinavian-defense-portuguese-gambit/).
 
 <a id="opening-035"></a>
 ## 035. French Defense Advance: Bishop Check Variation
@@ -683,7 +683,7 @@
 | 3...c5 | +0.39 | Attacks d4, challenging the base of White's pawn chain. |
 | 4.Bb5+ | +0.12 | Develops the bishop with check along b5–c6–d7–e8. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** 2,448 games in the September 2026 Lichess sample; 4.Bb5+ after 1.e4 e6 2.d4 d5 3.e5 c5. [Source](https://chessmoments.com/openings/french-defense-advance-variation-2/).
 
 <a id="opening-036"></a>
 ## 036. Danish Gambit: Queen Pressure Defense
@@ -743,7 +743,7 @@
 | 3.c3 | -0.48 | Offers a second pawn to speed development. |
 | 3...f5 | +0.13 | Challenges e4 and offers f5 to exf5; declines the immediate c-pawn capture. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** No direct game record confirmed in this audit. Zero exact prefixes in the 20,058-row Lichess CSV sample; this is not an all-time count.
 
 <a id="opening-039"></a>
 ## 039. Danish Gambit: Westwind Countergambit
@@ -763,7 +763,7 @@
 | 3.c3 | -0.48 | Offers the c-pawn for development. |
 | 3...b5 | +0.81 | Advances b5 and offers the pawn to Bxb5, seeking queenside activity instead of taking c3. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** No direct game record confirmed in this audit. Zero exact prefixes in the 20,058-row Lichess CSV sample; this is not an all-time count.
 
 <a id="opening-040"></a>
 ## 040. King's Gambit: Opposite Wing Countergambit
@@ -781,7 +781,7 @@
 | 2.f4 | -0.62 | Offers the f-pawn to ...exf4 in exchange for central and attacking chances. |
 | 2...b5 | +0.72 | Offers b5 to Bxb5, opening the possibility of queenside activity instead of accepting the f-pawn. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** No direct game record confirmed in this audit. A 1981 Tennessee Chess News text extraction has ambiguous notation (B5), so it is not counted as 2...b5.
 
 <a id="opening-041"></a>
 ## 041. Queen's Gambit: Sidewinder Countergambit
@@ -799,4 +799,4 @@
 | 2.c4 | -0.27 | Offers the c-pawn to challenge Black's central pawn. |
 | 2...g5 | +0.71 | Offers g5 to Bxg5 while gaining kingside space, instead of capturing c4. |
 
-**Game evidence:** No direct game record cited in this audit.
+**Game evidence:** Exact sequence independently indexed on [Schachzeit](https://www.schachzeit.com/en/openings/queens-gambit/with/g5), but the full page could not be retrieved and no actual game or count was confirmed.
