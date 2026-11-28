@@ -9,8 +9,9 @@ Anyone may propose a chess opening name. No title, minimum rating or audience is
 - Prefer a distinctive, meaningful, non-offensive name. Use the established parent opening where appropriate.
 - A gambit must offer material intentionally; a countergambit must respond to the opponent's gambit with a material offer. Use Variation, Defense, Attack or System when more appropriate.
 - Include a game, link, PGN or original analysis where available. A legal, interesting line can be proposed without a historical game, but clearly disclose missing evidence.
-- For names honoring players, distinguish documented use from invention. Do not claim priority without evidence or imply a player's endorsement. Earlier documented use is relevant, not necessarily decisive.
-- Engine evaluations are optional; if included, identify engine, version and search settings.
+- Prefer descriptive names instead of naming new variations after individual players. A player's use of an opening does not establish invention or endorsement. Document historical games separately; do not claim priority without evidence.
+- Explain what each move does in plain language and why someone might choose the opening.
+- Published annotated entries should include an actual engine evaluation after every half-move, with engine name, version, search settings and evaluation perspective. Submitters without an engine may request analysis during review. Never invent evaluations.
 
 ## Review
 
