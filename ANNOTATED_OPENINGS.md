@@ -1,6 +1,6 @@
 # Project Opening — Annotated opening catalog
 
-**41 unofficial opening-name proposals.** These names are not official Chess.com, Lichess or FIDE opening names, and descriptive replacements have not been exhaustively checked for prior usage. Historical games are leads, not claims of invention or player endorsement.
+**41 unofficial opening-name proposals.** These names are not official Chess.com, Lichess or FIDE opening names, and descriptive replacements have not been exhaustively checked for prior usage. Historical games are leads, not claims of invention or player endorsement. The Lugovskoy Gambit and Paulsen Variation are retained player-based proposals, not claims that either player invented or endorsed the line.
 
 ## Engine and evaluation method
 
@@ -15,9 +15,9 @@
 - [001 — French Defense: Gatekeeper Variation](#opening-001)
 - [002 — Caro-Kann Defense: Outpost Variation](#opening-002)
 - [003 — Zukertort Opening: Quiet Air Variation](#opening-003)
-- [004 — Scandinavian Defense: Queenside Fianchetto Gambit](#opening-004)
+- [004 — Scandinavian Defense: Lugovskoy Gambit](#opening-004)
 - [005 — Scandinavian Defense: Central Shelter Variation](#opening-005)
-- [006 — Clemenz Opening: Delayed English Variation](#opening-006)
+- [006 — Clemenz Opening: Paulsen Variation](#opening-006)
 - [007 — Nimzowitsch Defense: Falcon Attack](#opening-007)
 - [008 — Nimzowitsch Defense: Foundation Variation](#opening-008)
 - [009 — Nimzowitsch Defense: Anchor Variation](#opening-009)
@@ -106,7 +106,7 @@
 **Historical evidence:** Evgeny Postny–M. Klenburg, 2005; historical priority unverified. Game references and any claim of earliest use require independent verification.
 
 <a id="opening-004"></a>
-## 004. Scandinavian Defense: Queenside Fianchetto Gambit
+## 004. Scandinavian Defense: Lugovskoy Gambit
 
 **Move sequence:** `1.e4 d5 2.b3`  
 **Final preliminary evaluation:** -0.99  
@@ -140,7 +140,7 @@
 **Historical evidence:** Alexander Alexandrovich Ivanov–Aleksandr Rakhmanov, 2017; verify game and priority. Game references and any claim of earliest use require independent verification.
 
 <a id="opening-006"></a>
-## 006. Clemenz Opening: Delayed English Variation
+## 006. Clemenz Opening: Paulsen Variation
 
 **Move sequence:** `1.h3 e5 2.c4`  
 **Final preliminary evaluation:** -0.39  
