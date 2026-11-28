@@ -1,6 +1,6 @@
 # Project Opening — Annotated opening catalog
 
-**41 unofficial opening-name proposals.** These names are not official Chess.com, Lichess or FIDE opening names, and descriptive replacements have not been exhaustively checked for prior usage. Historical games are leads, not claims of invention or player endorsement. The Lugovskoy Gambit and Paulsen Variation are retained player-based proposals, not claims that either player invented or endorsed the line.
+**41 unofficial opening-name proposals.** These names are not official Chess.com, Lichess or FIDE opening names, and descriptive replacements have not been exhaustively checked for prior usage. See the [evidence audit](EVIDENCE.md) for the opening-name comparison, game counts and tournament records. Historical records are not claims of invention or player endorsement. The Lugovskoy Gambit and Paulsen Variation are retained player-based proposals, not claims that either player invented or endorsed the line.
 
 ## Engine and evaluation method
 
@@ -69,7 +69,7 @@
 | 1...e6 | +0.42 | Prepares ...d5 and opens a path for the king's bishop, while leaving the c8 bishop behind the e6 pawn. |
 | 2.h3 | -0.25 | Controls g4 and gives the king a possible escape square later; does not develop a piece or add central pressure. |
 
-**Historical evidence:** johnpaul888–Alexandre_Sacha0, 2022; game reference needs confirmation. Game references and any claim of earliest use require independent verification.
+**Game evidence:** 365Chess explorer lists the exact line and recorded continuations, including ...g6, ...c5 and ...d5. The earlier Johnpaul game lead is not needed. [Source](https://www.365chess.com/opening.php?m=4&ms=e4.e6.h3&n=747&ns=1.46.747)
 
 <a id="opening-002"></a>
 ## 002. Caro-Kann Defense: Outpost Variation
@@ -86,7 +86,7 @@
 | 1...c6 | +0.62 | Prepares ...d5 with pawn support from c6. |
 | 2.a4 | +0.06 | Controls b5 and gains queenside space; delays central development. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 365Chess lists two games: Barrow–Al Il and Grube–Yanik, both 0–1. [Source](https://www.365chess.com/opening.php?m=4&ms=e4.c6.a4&n=1461&ns=97.187.1461)
 
 <a id="opening-003"></a>
 ## 003. Zukertort Opening: Quiet Air Variation
@@ -103,7 +103,7 @@
 | 1...d6 | +0.39 | Controls e5 and opens the c8 bishop's diagonal; keeps several central structures available. |
 | 2.h3 | +0.08 | Controls g4, preventing an unsupported piece from comfortably occupying that square, at the cost of a tempo. |
 
-**Historical evidence:** Evgeny Postny–M. Klenburg, 2005; historical priority unverified. Game references and any claim of earliest use require independent verification.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-004"></a>
 ## 004. Scandinavian Defense: Lugovskoy Gambit
@@ -120,7 +120,7 @@
 | 1...d5 | +0.21 | Immediately challenges the e4 pawn. |
 | 2.b3 | -0.99 | Prepares Bb2 but leaves e4 available to ...dxe4; White may pursue development instead of immediate recovery. |
 
-**Historical evidence:** Maxim Lugovskoy–Debaraj Chatterjee, 2019; https://chessmoments.com/games/1179595-lugovskoy-vs-chatterjee-tch-ban-premier-2019/. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Maxim Lugovskoy–Debaraj Chatterjee, 2019, ½–½; HugoChess indexed game 2042422 displays the defining sequence. Source search result was accessible, but the player page redirected when reopened. [Source](https://www.hugochess.com/wbase/player/5070)
 
 <a id="opening-005"></a>
 ## 005. Scandinavian Defense: Central Shelter Variation
@@ -137,7 +137,7 @@
 | 1...d5 | +0.21 | Directly challenges the e4 pawn. |
 | 2.d3 | -0.40 | Supports e4, opens the c1 bishop, and accepts a relatively modest central setup. |
 
-**Historical evidence:** Alexander Alexandrovich Ivanov–Aleksandr Rakhmanov, 2017; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** 14,514 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/scandinavian-defense/)
 
 <a id="opening-006"></a>
 ## 006. Clemenz Opening: Paulsen Variation
@@ -154,7 +154,7 @@
 | 1...e5 | -0.03 | Claims central space and frees the f8 bishop and queen. |
 | 2.c4 | -0.39 | Controls d5 and establishes an English-style queenside pawn structure. |
 
-**Historical evidence:** Wilfried Paulsen–Hermann von Gottschall, 1892; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Wilfried Paulsen–Hermann von Gottschall, 1892; 365Chess indexed score displays 1.h3 e5 2.c4. The full page returned 403 when reopened. [Source](https://www.365chess.com/game.php?gid=2695115)
 
 <a id="opening-007"></a>
 ## 007. Nimzowitsch Defense: Falcon Attack
@@ -171,7 +171,7 @@
 | 1...Nc6 | +0.23 | Develops the knight, attacks e5, and controls d4. |
 | 2.Bc4 | 0.00 | Develops the bishop toward f7 and prepares castling; ...Nf6 can challenge e4. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 10,299 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/nimzowitsch-defense/)
 
 <a id="opening-008"></a>
 ## 008. Nimzowitsch Defense: Foundation Variation
@@ -188,7 +188,7 @@
 | 1...Nc6 | +0.23 | Develops the knight and controls d4 and e5. |
 | 2.c3 | -0.44 | Supports a future d4 pawn advance, but occupies the natural c3 square for White's knight. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 1,905 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/nimzowitsch-defense/)
 
 <a id="opening-009"></a>
 ## 009. Nimzowitsch Defense: Anchor Variation
@@ -205,7 +205,7 @@
 | 1...Nc6 | +0.23 | Develops the knight and controls d4 and e5. |
 | 2.d3 | -0.16 | Reinforces e4 and frees the c1 bishop, without directly challenging the c6 knight. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 3,051 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/nimzowitsch-defense/)
 
 <a id="opening-010"></a>
 ## 010. Nimzowitsch Defense: Vanguard Attack
@@ -222,7 +222,7 @@
 | 1...Nc6 | +0.23 | Develops the knight and controls d4 and e5. |
 | 2.f4 | -0.18 | Controls e5 and gains kingside space, while weakening the e1 king's diagonal toward h4. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 4,300 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/nimzowitsch-defense/)
 
 <a id="opening-011"></a>
 ## 011. Owen Defense: Crossfire Variation
@@ -239,7 +239,7 @@
 | 1...b6 | +0.70 | Prepares ...Bb7 to pressure the long diagonal and e4. |
 | 2.Bc4 | +0.27 | Develops the bishop toward f7 and prepares kingside castling. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 13,104 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/owen-defense/)
 
 <a id="opening-012"></a>
 ## 012. Owen Defense: Cavalry Variation
@@ -256,7 +256,7 @@
 | 1...b6 | +0.70 | Prepares to develop the c8 bishop on b7. |
 | 2.Nf3 | +0.57 | Develops the knight, controls e5 and d4, and prepares castling. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 37,503 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/owen-defense/)
 
 <a id="opening-013"></a>
 ## 013. Owen Defense: Iron Front Variation
@@ -273,7 +273,7 @@
 | 1...b6 | +0.70 | Prepares ...Bb7 and long-diagonal pressure. |
 | 2.f4 | +0.12 | Controls e5 and expands on the kingside; weakens the king's diagonal and may expose e4 to ...Bb7. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 4,986 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/owen-defense/)
 
 <a id="opening-014"></a>
 ## 014. Owen Defense: Mirror Fianchetto Variation
@@ -290,7 +290,7 @@
 | 1...b6 | +0.70 | Prepares ...Bb7. |
 | 2.g3 | +0.07 | Prepares Bg2, potentially contesting the opposite long diagonal; does not directly defend e4. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 1,367 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/owen-defense/)
 
 <a id="opening-015"></a>
 ## 015. Owen Defense: Shelter Variation
@@ -307,7 +307,7 @@
 | 1...b6 | +0.70 | Prepares queenside bishop development. |
 | 2.d3 | +0.33 | Defends e4 and opens the c1 bishop's diagonal. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 3,736 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/owen-defense/)
 
 <a id="opening-016"></a>
 ## 016. Pirc Defense: Flexible Knight Variation
@@ -324,7 +324,7 @@
 | 1...d6 | +0.48 | Controls e5, opens the c8 bishop's diagonal, and keeps ...Nf6 or ...g6 available. |
 | 2.Nf3 | +0.44 | Develops the knight, controls d4 and e5, and prepares kingside castling. |
 
-**Historical evidence:** Carlsen–Nakamura, 2023; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Magnus Carlsen–Hikaru Nakamura, 2023-07-21, ½–½; TWIC game score confirms 1.e4 d6 2.Nf3. Also 80,977 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/games/2235820-carlsen-vs-nakamura-bullet-chess-winners-2023/)
 
 <a id="opening-017"></a>
 ## 017. Pirc Defense: Spearpoint Variation
@@ -341,7 +341,7 @@
 | 1...d6 | +0.48 | Controls e5 and keeps Black's setup flexible. |
 | 2.Bc4 | +0.22 | Develops the bishop toward f7 and prepares castling; Black may gain time with central pawn play. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 22,733 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/pirc-defense/)
 
 <a id="opening-018"></a>
 ## 018. Pirc Defense: Queen's Lance Variation
@@ -358,7 +358,7 @@
 | 1...d6 | +0.48 | Controls e5 and opens the c8 bishop's diagonal. |
 | 2.Qf3 | -0.17 | Places the queen on f3, supports e4, eyes f7 along the f-file and occupies the knight's natural f3 square. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 3,081 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/pirc-defense/)
 
 <a id="opening-019"></a>
 ## 019. Pirc Defense: Reserve Variation
@@ -375,7 +375,7 @@
 | 1...d6 | +0.48 | Controls e5 and keeps central options open. |
 | 2.d3 | +0.04 | Supports e4 and frees the c1 bishop; White has not developed a piece yet. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 6,390 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/pirc-defense/)
 
 <a id="opening-020"></a>
 ## 020. Caro-Kann Defense: Hammerhead Attack
@@ -392,7 +392,7 @@
 | 1...c6 | +0.62 | Prepares ...d5 with pawn support. |
 | 2.f4 | +0.10 | Controls e5, gains space, and weakens the e1–h4 diagonal; Black can still challenge e4 with ...d5. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 25,400 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/caro-kann-defense/)
 
 <a id="opening-021"></a>
 ## 021. Caro-Kann Defense: Premature Advance Variation
@@ -409,7 +409,7 @@
 | 1...c6 | +0.62 | Prepares ...d5 and supports that square. |
 | 2.e5 | +0.07 | Gains space and controls d6 and f6, but leaves e5 without pawn support. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 7,463 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/caro-kann-defense/)
 
 <a id="opening-022"></a>
 ## 022. Caro-Kann Defense: Flexible Knight Variation
@@ -426,7 +426,7 @@
 | 1...c6 | +0.62 | Prepares a supported ...d5. |
 | 2.Nf3 | +0.42 | Develops the knight, controls e5 and d4, and prepares castling. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 184,156 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/caro-kann-defense/)
 
 <a id="opening-023"></a>
 ## 023. French Defense: Open Diagonal Variation
@@ -443,7 +443,7 @@
 | 1...e6 | +0.42 | Prepares ...d5 and frees the f8 bishop. |
 | 2.Bc4 | -0.18 | Develops the bishop toward the a2–g8 diagonal; the e6 pawn blocks its direct line to f7, and ...d5 may attack the bishop. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 35,283 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/french-defense/)
 
 <a id="opening-024"></a>
 ## 024. French Defense: Inner Knight Variation
@@ -460,7 +460,7 @@
 | 1...e6 | +0.42 | Prepares ...d5 and opens the f8 bishop's diagonal. |
 | 2.Ne2 | +0.09 | Develops the knight to e2, supports f4 and d4, and keeps the f-pawn free, but temporarily blocks the f1 bishop. |
 
-**Historical evidence:** Nakamura–Wesley So, 2021; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Hikaru Nakamura–Wesley So, 2021-12-19, 1–0; TWIC 1415; exact sequence in PGN. [Source](https://chessmoments.com/games/1705414-nakamura-vs-so-chess-com-speed-2021/)
 
 <a id="opening-025"></a>
 ## 025. French Defense: Delayed Kingside Fianchetto Variation
@@ -478,7 +478,7 @@
 | 2.d4 | +0.19 | Establishes a two-pawn center and frees the c1 bishop. |
 | 2...g6 | +0.65 | Prepares ...Bg7 to pressure the long diagonal, delaying the standard ...d5 challenge. |
 
-**Historical evidence:** MVL–Nakamura, 2016; source not confirmed. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Maxime Vachier-Lagrave–Hikaru Nakamura, 2016-08-24, 0–1; TWIC 1138; exact sequence in PGN. [Source](https://chessmoments.com/games/593857-vachier-lagrave-vs-nakamura-chess-com-sf-blitz-1m-1spm-2016/)
 
 <a id="opening-026"></a>
 ## 026. Polish Opening: Queenside Brace Variation
@@ -497,7 +497,7 @@
 | 2...Nf6 | -0.31 | Develops the knight and controls e4 and d5. |
 | 3.a3 | -0.51 | Reinforces b4 and creates a queenside pawn base; does not develop another piece. |
 
-**Historical evidence:** Chernyshov–Lesiak, 2012; source needs verification. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Hikaru Nakamura–Gukesh D, 2025-10-04, 1–0; exact sequence in PGN. [Source](https://chessmoments.com/games/3185849-nakamura-vs-d-checkmate-usa-vs-india-2025/)
 
 <a id="opening-027"></a>
 ## 027. Scandinavian Defense, Portuguese Gambit: Queenside Interposition Variation
@@ -521,7 +521,7 @@
 | 5.Bb5+ | +0.82 | Checks the king along b5–c6–d7–e8 and develops the bishop. |
 | 5...c6 | +0.85 | Blocks the check, attacks the b5 bishop, and leaves c6 available to capture. |
 
-**Historical evidence:** Demchenko–Dzhumaev, 2017; classification and priority need review. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Anton Demchenko–Marat Dzhumaev, 2017-10-29, 1–0; exact opening sequence in recorded game. [Source](https://chessmoments.com/games/791764-demchenko-vs-dzhumaev-2nd-paytakht-cup-2017/)
 
 <a id="opening-028"></a>
 ## 028. Caro-Kann Defense, von Hennig Gambit: Pawn Wedge Defense
@@ -545,7 +545,7 @@
 | 5.f3 | -0.31 | Attacks the e4 pawn and offers another pawn if Black captures on f3. |
 | 5...e3 | +0.58 | Pushes the pawn to e3, avoiding the immediate f-pawn capture and creating an advanced wedge. |
 
-**Historical evidence:** Lorenzo de la Riva–Eljanov, 2023; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Lazaro Lorenzo De La Riva–Pavel Eljanov, 2023-04-11, 0–1; TWIC 1484; exact sequence in PGN. [Source](https://chessmoments.com/games/2128025-riva-vs-eljanov-titled-tue-11th-apr-early-2023/)
 
 <a id="opening-029"></a>
 ## 029. Caro-Kann Defense, von Hennig Gambit: Bishop Chase Attack
@@ -570,7 +570,7 @@
 | 5...Bf5 | -0.26 | Develops the c8 bishop to f5, adding another defender of e4. |
 | 6.g4 | -0.39 | Attacks the f5 bishop and gains kingside space, at the cost of king safety. |
 
-**Historical evidence:** Badmatsyrenov–Svane, 2023; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Oleg Badmatsyrenov–Rasmus Svane, 2023-08-15, 1–0; TWIC 1502; exact sequence in PGN. [Source](https://chessmoments.com/games/2266426-badmatsyrenov-vs-svane-titled-tue-15th-aug-early-2023/)
 
 <a id="opening-030"></a>
 ## 030. Polish Opening: Early Castling Variation
@@ -592,7 +592,7 @@
 | 4.e3 | -0.93 | Frees the f1 bishop and supports d4. |
 | 4...O-O | -0.93 | Castles kingside, bringing the rook to f8 and improving king safety. |
 
-**Historical evidence:** Mamedyarov–Giri, 2018; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Shakhriyar Mamedyarov–Anish Giri, 2018-09-07, 0–1; TWIC 1244; exact sequence in PGN. [Source](https://chessmoments.com/games/946856-mamedyarov-vs-giri-chess-com-speed-3m-1spm-2018/)
 
 <a id="opening-031"></a>
 ## 031. English Opening: Crosswing Gambit
@@ -609,7 +609,7 @@
 | 1...e5 | +0.01 | Claims e5 and opens the f8 bishop. |
 | 2.b4 | -1.16 | Offers the b-pawn to the f8 bishop while gaining queenside space; White hopes for activity. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-032"></a>
 ## 032. Polish Opening: Eastern Fianchetto Defense
@@ -625,7 +625,7 @@
 | 1.b4 | -0.44 | Gains queenside space and prepares Bb2. |
 | 1...g6 | -0.03 | Prepares ...Bg7 to control the long diagonal, including b2 and a1. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 2,354 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/polish-opening/)
 
 <a id="opening-033"></a>
 ## 033. Polish Opening: Parallel Fianchetto Defense
@@ -641,7 +641,7 @@
 | 1.b4 | -0.44 | Gains queenside space and prepares Bb2. |
 | 1...b6 | +0.09 | Prepares ...Bb7 and controls a5 and c5, while leaving the center uncommitted. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** 1,328 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/openings/polish-opening/)
 
 <a id="opening-034"></a>
 ## 034. Portuguese Gambit: Queen Shield Variation
@@ -662,7 +662,7 @@
 | 3...Bg4 | +1.22 | Develops the bishop and attacks the d1 queen along the open diagonal. |
 | 4.Qd3 | +0.01 | Moves the queen off the attacked d1 square, directly defends d4, and leaves the queen available for later central or kingside play. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-035"></a>
 ## 035. French Defense Advance: Bishop Check Variation
@@ -683,7 +683,7 @@
 | 3...c5 | +0.39 | Attacks d4, challenging the base of White's pawn chain. |
 | 4.Bb5+ | +0.12 | Develops the bishop with check along b5–c6–d7–e8. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-036"></a>
 ## 036. Danish Gambit: Queen Pressure Defense
@@ -703,7 +703,7 @@
 | 3.c3 | -0.48 | Offers the c-pawn to accelerate development and open lines. |
 | 3...Qe7 | -0.35 | Develops the queen to e7, attacking e4 down the e-file; does not take the c-pawn. |
 
-**Historical evidence:** Theodorou–Gawain Jones, 2022; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Nikolas Theodorou–Gawain Jones, 2022-11-12, 1–0; TWIC 1462. Also 633 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/games/1986601-theodorou-vs-jones-chess-com-speedchess-q2sw-2022/)
 
 <a id="opening-037"></a>
 ## 037. Danish Gambit: Advanced Pawn Defense
@@ -723,7 +723,7 @@
 | 3.c3 | -0.48 | Offers c3 to open development lines. |
 | 3...d3 | +0.46 | Advances the pawn to d3, where it may restrict White's pieces or be captured by the f1 bishop. |
 
-**Historical evidence:** Theodorou–Pa Iniyan, May 2022; verify game and priority. Game references and any claim of earliest use require independent verification.
+**Game evidence:** Nikolas Theodorou–Pa Iniyan, 2022-05-21, 0–1; TWIC 1437. Also 1,138 games in the September 2026 Lichess sample. [Source](https://chessmoments.com/games/1822479-theodorou-vs-iniyan-chess-com-rcc-wk15-swiss-2022/)
 
 <a id="opening-038"></a>
 ## 038. Danish Gambit: Crosscurrent Countergambit
@@ -743,7 +743,7 @@
 | 3.c3 | -0.48 | Offers a second pawn to speed development. |
 | 3...f5 | +0.13 | Challenges e4 and offers f5 to exf5; declines the immediate c-pawn capture. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-039"></a>
 ## 039. Danish Gambit: Westwind Countergambit
@@ -763,7 +763,7 @@
 | 3.c3 | -0.48 | Offers the c-pawn for development. |
 | 3...b5 | +0.81 | Advances b5 and offers the pawn to Bxb5, seeking queenside activity instead of taking c3. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-040"></a>
 ## 040. King's Gambit: Opposite Wing Countergambit
@@ -781,7 +781,7 @@
 | 2.f4 | -0.62 | Offers the f-pawn to ...exf4 in exchange for central and attacking chances. |
 | 2...b5 | +0.72 | Offers b5 to Bxb5, opening the possibility of queenside activity instead of accepting the f-pawn. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
 
 <a id="opening-041"></a>
 ## 041. Queen's Gambit: Sidewinder Countergambit
@@ -799,4 +799,4 @@
 | 2.c4 | -0.27 | Offers the c-pawn to challenge Black's central pawn. |
 | 2...g5 | +0.71 | Offers g5 to Bxg5 while gaining kingside space, instead of capturing c4. |
 
-**Historical evidence:** No specific game cited in this release; contributions welcome.
+**Game evidence:** No direct game record cited in this audit.
