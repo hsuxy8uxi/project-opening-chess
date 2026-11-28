@@ -15,7 +15,7 @@ No chess title, book publication, or minimum rating is required. Unusual or obje
 
 ## Catalog
 
-The initial catalog contains 41 project-proposed names toward a goal of 250. These are **unofficial working names**, not established chess terminology or independently endorsed names. We favor descriptive names over names honoring individual players. Historical game evidence needs further verification before any claim of priority. The current engine analysis is preliminary (Sunfish 2023 JavaScript port, depth 5).
+The initial catalog contains 41 project-proposed names toward a goal of 250. These are **unofficial working names**, not established chess terminology or independently endorsed names. We generally favor descriptive names over names honoring individual players, with selected exceptions such as the Lugovskoy Gambit and Paulsen Variation. Historical game evidence needs further verification before any claim of priority. The current engine analysis is preliminary (Sunfish 2023 JavaScript port, depth 5).
 
 - **[Read all 41 annotated openings](ANNOTATED_OPENINGS.md)** — move-by-move engine evaluations, explanations, strategic reasons and historical evidence.
 - [Opening catalog (TSV)](openings.tsv) — machine-readable data.
