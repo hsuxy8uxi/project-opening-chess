@@ -1,0 +1,42 @@
+id	name	moves	status	evidence_notes
+001	French Defense: Gatekeeper Variation	1.e4 e6 2.h3	project proposal; not independently recognized	johnpaul888–Alexandre_Sacha0, 2022; game reference needs confirmation
+002	Caro-Kann Defense: Outpost Variation	1.e4 c6 2.a4	project proposal; not independently recognized	Game evidence not included in this release
+003	Zukertort Opening: Postny Variation	1.Nf3 d6 2.h3	project proposal; not independently recognized	Evgeny Postny–M. Klenburg, 2005; historical priority unverified
+004	Scandinavian Defense: Lugovskoy Gambit	1.e4 d5 2.b3	project proposal; not independently recognized	Maxim Lugovskoy–Debaraj Chatterjee, 2019; https://chessmoments.com/games/1179595-lugovskoy-vs-chatterjee-tch-ban-premier-2019/
+005	Scandinavian Defense: Ivanov Variation	1.e4 d5 2.d3	project proposal; not independently recognized	Alexander Alexandrovich Ivanov–Aleksandr Rakhmanov, 2017; verify game and priority
+006	Clemenz Opening: Paulsen Variation	1.h3 e5 2.c4	project proposal; not independently recognized	Wilfried Paulsen–Hermann von Gottschall, 1892; verify game and priority
+007	Nimzowitsch Defense: Falcon Attack	1.e4 Nc6 2.Bc4	project proposal; not independently recognized	Game evidence not included in this release
+008	Nimzowitsch Defense: Foundation Variation	1.e4 Nc6 2.c3	project proposal; not independently recognized	Game evidence not included in this release
+009	Nimzowitsch Defense: Anchor Variation	1.e4 Nc6 2.d3	project proposal; not independently recognized	Game evidence not included in this release
+010	Nimzowitsch Defense: Vanguard Attack	1.e4 Nc6 2.f4	project proposal; not independently recognized	Game evidence not included in this release
+011	Owen Defense: Crossfire Variation	1.e4 b6 2.Bc4	project proposal; not independently recognized	Game evidence not included in this release
+012	Owen Defense: Cavalry Variation	1.e4 b6 2.Nf3	project proposal; not independently recognized	Game evidence not included in this release
+013	Owen Defense: Iron Front Variation	1.e4 b6 2.f4	project proposal; not independently recognized	Game evidence not included in this release
+014	Owen Defense: Mirror Fianchetto Variation	1.e4 b6 2.g3	project proposal; not independently recognized	Game evidence not included in this release
+015	Owen Defense: Shelter Variation	1.e4 b6 2.d3	project proposal; not independently recognized	Game evidence not included in this release
+016	Pirc Defense: Carlsen Variation	1.e4 d6 2.Nf3	project proposal; not independently recognized	Carlsen–Nakamura, 2023; verify game and priority
+017	Pirc Defense: Spearpoint Variation	1.e4 d6 2.Bc4	project proposal; not independently recognized	Game evidence not included in this release
+018	Pirc Defense: Queen's Lance Variation	1.e4 d6 2.Qf3	project proposal; not independently recognized	Game evidence not included in this release
+019	Pirc Defense: Reserve Variation	1.e4 d6 2.d3	project proposal; not independently recognized	Game evidence not included in this release
+020	Caro-Kann Defense: Hammerhead Attack	1.e4 c6 2.f4	project proposal; not independently recognized	Game evidence not included in this release
+021	Caro-Kann Defense: Premature Advance Variation	1.e4 c6 2.e5	project proposal; not independently recognized	Game evidence not included in this release
+022	Caro-Kann Defense: Flexible Knight Variation	1.e4 c6 2.Nf3	project proposal; not independently recognized	Game evidence not included in this release
+023	French Defense: Open Diagonal Variation	1.e4 e6 2.Bc4	project proposal; not independently recognized	Game evidence not included in this release
+024	French Defense: Nakamura Knight Variation	1.e4 e6 2.Ne2	project proposal; not independently recognized	Nakamura–Wesley So, 2021; verify game and priority
+025	French Defense: Nakamura Fianchetto Defense	1.e4 e6 2.d4 g6	project proposal; not independently recognized	MVL–Nakamura, 2016; source not confirmed
+026	Polish Opening: Chernyshov Variation	1.b4 e6 2.Bb2 Nf6 3.a3	project proposal; not independently recognized	Chernyshov–Lesiak, 2012; source needs verification
+027	Scandinavian Defense, Portuguese Gambit: Dzhumaev Double Gambit	1.e4 d5 2.exd5 Nf6 3.d4 Bg4 4.f3 Bf5 5.Bb5+ c6	project proposal; not independently recognized	Demchenko–Dzhumaev, 2017; classification and priority need review
+028	Caro-Kann Defense, von Hennig Gambit: Eljanov Defense	1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Bc4 Nf6 5.f3 e3	project proposal; not independently recognized	Lorenzo de la Riva–Eljanov, 2023; verify game and priority
+029	Caro-Kann Defense, von Hennig Gambit: Badmatsyrenov Attack	1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Bc4 Nf6 5.f3 Bf5 6.g4	project proposal; not independently recognized	Badmatsyrenov–Svane, 2023; verify game and priority
+030	Polish Opening: Giri Castling Variation	1.b4 e5 2.Bb2 Bxb4 3.Bxe5 Nf6 4.e3 O-O	project proposal; not independently recognized	Mamedyarov–Giri, 2018; verify game and priority
+031	English Opening: Crosswing Gambit	1.c4 e5 2.b4	project proposal; not independently recognized	Game evidence not included in this release
+032	Polish Opening: Eastern Fianchetto Defense	1.b4 g6	project proposal; not independently recognized	Game evidence not included in this release
+033	Polish Opening: Parallel Fianchetto Defense	1.b4 b6	project proposal; not independently recognized	Game evidence not included in this release
+034	Portuguese Gambit: Queen Shield Variation	1.e4 d5 2.exd5 Nf6 3.d4 Bg4 4.Qd3	project proposal; not independently recognized	Game evidence not included in this release
+035	French Defense Advance: Bishop Check Variation	1.e4 e6 2.d4 d5 3.e5 c5 4.Bb5+	project proposal; not independently recognized	Game evidence not included in this release
+036	Danish Gambit: Jones Defense	1.e4 e5 2.d4 exd4 3.c3 Qe7	project proposal; not independently recognized	Theodorou–Gawain Jones, 2022; verify game and priority
+037	Danish Gambit: Iniyan Defense	1.e4 e5 2.d4 exd4 3.c3 d3	project proposal; not independently recognized	Theodorou–Pa Iniyan, May 2022; verify game and priority
+038	Danish Gambit: Crosscurrent Countergambit	1.e4 e5 2.d4 exd4 3.c3 f5	project proposal; not independently recognized	Game evidence not included in this release
+039	Danish Gambit: Westwind Countergambit	1.e4 e5 2.d4 exd4 3.c3 b5	project proposal; not independently recognized	Game evidence not included in this release
+040	King's Gambit: Opposite Wing Countergambit	1.e4 e5 2.f4 b5	project proposal; not independently recognized	Game evidence not included in this release
+041	Queen's Gambit: Sidewinder Countergambit	1.d4 d5 2.c4 g5	project proposal; not independently recognized	Game evidence not included in this release
