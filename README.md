@@ -6,7 +6,7 @@ A community-driven project to discover, propose, review and document names for p
 
 ## Submit a new chess opening
 
-1. Check existing opening databases and the [Project Opening catalog](openings.tsv).
+1. Check existing opening databases and the [annotated Project Opening catalog](ANNOTATED_OPENINGS.md).
 2. [Submit an opening proposal](https://github.com/hsuxy8uxi/project-opening-chess/issues/new?template=opening-proposal.md) with the exact legal moves, proposed name, and rationale.
 3. Community members can check transpositions, existing names, game evidence and terminology.
 4. Maintainers can accept, revise or decline proposals with a reason.
@@ -15,9 +15,10 @@ No chess title, book publication, or minimum rating is required. Unusual or obje
 
 ## Catalog
 
-The initial catalog contains 41 project-proposed names toward a goal of 250. These are **unofficial working names**, not established chess terminology or independently endorsed names. Historical attributions and game evidence need further verification before any claim of priority.
+The initial catalog contains 41 project-proposed names toward a goal of 250. These are **unofficial working names**, not established chess terminology or independently endorsed names. We favor descriptive names over names honoring individual players. Historical game evidence needs further verification before any claim of priority. The current engine analysis is preliminary (Sunfish 2023 JavaScript port, depth 5).
 
-- [Opening catalog (TSV)](openings.tsv)
+- **[Read all 41 annotated openings](ANNOTATED_OPENINGS.md)** — move-by-move engine evaluations, explanations, strategic reasons and historical evidence.
+- [Opening catalog (TSV)](openings.tsv) — machine-readable data.
 - [Contribution and naming guidelines](CONTRIBUTING.md)
 - [Open proposals](https://github.com/hsuxy8uxi/project-opening-chess/issues)
 
