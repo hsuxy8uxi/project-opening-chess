@@ -10,13 +10,21 @@ title: "Opening proposal: "
 
 **Existing parent opening, if any**
 
-**Why this name?**
+**Why this name? (Descriptive names preferred)**
+
+**Why might a player choose this opening?**
+
+**Plain-language explanation of each move**
 
 **Existing-name and transposition checks (links or databases checked)**
 
 **Game evidence or original analysis (if available)**
 
-**Classification and optional engine evaluation**
+**Classification**
+
+**Engine evaluations after every half-move (or request analysis)**
+
+Engine name/version, search depth or time limit, and score perspective:
 
 **Anything uncertain or requiring further review?**
 
